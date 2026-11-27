@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Qwen, meet Harness.</title>
+  <desc id="desc">Your Qwen Plus/Pro subscription connects models, web search and vision to DeepSeek Harness.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#160f2e"/><stop offset="1" stop-color="#2a1a52"/></linearGradient>
+    <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+  </defs>
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <circle cx="1130" cy="80" r="190" fill="#8b5cf6" opacity="0.14"/>
+  <circle cx="160" cy="380" r="160" fill="#2dd4bf" opacity="0.10"/>
+  <g opacity="0.9">
+    <polygon points="1010,150 985,255 1065,225" fill="#c6531d"/>
+    <polygon points="1150,150 1175,255 1095,225" fill="#c6531d"/>
+    <polygon points="1065,225 1095,225 1180,290 1130,345 1080,375 1030,345 980,290" fill="#e8722a"/>
+    <polygon points="1065,225 1095,225 1080,290" fill="#f08c3e"/>
+    <polygon points="980,290 1030,345 1055,320 1030,290" fill="#f7e6d0"/>
+    <polygon points="1180,290 1130,345 1105,320 1130,290" fill="#f7e6d0"/>
+    <polygon points="1055,320 1105,320 1080,375" fill="#fdf3e3"/>
+    <polygon points="1062,338 1098,338 1080,360" fill="#3a2318"/>
+  </g>
+  <text x="80" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#f5f3ff">Qwen, meet Harness.</text>
+  <text x="80" y="228" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#c4b5fd">One Qwen sign-in for models, search and vision.</text>
+  <rect x="80" y="258" width="220" height="5" rx="2.5" fill="url(#accent)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#e9d5ff">
+    <rect x="80" y="300" width="150" height="40" rx="20" fill="#8b5cf6" opacity="0.25"/>
+    <text x="105" y="326">Plus / Pro</text>
+    <rect x="245" y="300" width="210" height="40" rx="20" fill="#2dd4bf" opacity="0.22"/>
+    <text x="270" y="326">OAuth device flow</text>
+    <rect x="470" y="300" width="230" height="40" rx="20" fill="#8b5cf6" opacity="0.25"/>
+    <text x="495" y="326">Harness owns the loop</text>
+  </g>
+</svg>
