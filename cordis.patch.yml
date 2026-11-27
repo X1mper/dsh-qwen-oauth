@@ -1,0 +1,17 @@
+# Bundle patch for dsh-qwen-oauth.
+# Independent loader entries over one shared runtime service:
+#   qwen-runtime    — owns accounts, credentials and the shared Qwen client pool
+#   llm-qwen-oauth  — LLM adapter routes (one per named account)
+#   qwen-account    — owner-gated HTTP bridge for the settings UI
+#   qwen-web-search — ctx.web search provider over the Qwen MCP backend
+- insert:
+    - id: qwen-runtime
+      name: 'dsh-qwen-oauth/runtime'
+    - id: llm-qwen-oauth
+      name: 'dsh-qwen-oauth'
+    - id: qwen-account
+      name: 'dsh-qwen-oauth/account'
+    - id: qwen-web-search
+      name: 'dsh-qwen-oauth/search'
+    - id: qwen-context-indicator
+      name: 'dsh-qwen-oauth/context'
